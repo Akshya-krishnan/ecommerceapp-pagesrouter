@@ -1,0 +1,86 @@
+.aboutHero {
+  background-image: url("https://images.unsplash.com/photo-1503387762-592deb58ef4e");
+  background-size: cover;
+  background-position: center;
+}
+
+.aboutOverlay {
+  background: rgba(0, 0, 0, 0.75);
+  min-height: 100vh;
+}
+
+.aboutLeft {
+  max-width: 500px;
+}
+
+.aboutLine {
+  display: inline-block;
+  width: 5px;
+  height: 60px;
+  background-color: #f9b233;
+  margin-bottom: 20px;
+}
+
+.aboutTitle {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.aboutDesc {
+  color: #dcdcdc;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.aboutBtn {
+  background-color: #f9b233;
+  color: #000;
+  padding: 12px 28px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.aboutBtn:hover {
+  background-color: #e0a020;
+}
+
+.whatTitle {
+  color: #f9b233;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.whatBox {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  color: white;
+}
+
+.whatIcon {
+  font-size: 40px;
+  color: #f9b233;
+}
+
+.whatBox h6 {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.whatBox p {
+  font-size: 0.9rem;
+  color: #cfcfcf;
+}
+
+@media (max-width: 768px) {
+  .aboutTitle {
+    font-size: 2.2rem;
+  }
+
+  .whatBox {
+    flex-direction: column;
+  }
+}

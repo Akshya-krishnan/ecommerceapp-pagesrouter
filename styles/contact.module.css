@@ -1,0 +1,60 @@
+.contactHero {
+  background-image: url("https://t4.ftcdn.net/jpg/04/28/83/13/360_F_428831304_hJvIAY5N71vNZE2TOEFA19IWOlgwqJFO.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.contactOverlay {
+  background: rgba(0, 0, 0, 0.75);
+  min-height: 100vh;
+}
+
+.contactLine {
+  display: inline-block;
+  width: 5px;
+  height: 60px;
+  background-color: #f9b233;
+  margin-bottom: 20px;
+}
+
+.contactTitle {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.contactDesc {
+  color: #dcdcdc;
+  max-width: 450px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.contactDetails {
+  max-width: 450px;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.contactIcon {
+  font-size: 24px;
+  color: #f9b233;
+}
+
+@media (max-width: 768px) {
+  .contactTitle {
+    font-size: 2.2rem;
+  }
+
+  .contactDesc {
+    font-size: 0.95rem;
+  }
+}

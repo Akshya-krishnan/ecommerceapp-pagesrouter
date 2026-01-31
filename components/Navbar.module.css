@@ -1,0 +1,76 @@
+.navbar {
+  height: 64px;
+  background: #111827;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: relative;
+  z-index: 10;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.link {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link:hover {
+  color: white;
+}
+
+.cart {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #fbbf24;
+  text-decoration: none;
+}
+
+
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  z-index: 20; 
+}
+
+
+@media (max-width: 768px) {
+  .links {
+    position: absolute;
+    top: 64px;
+    right: 0;
+    background: #111827;
+    flex-direction: column;
+    width: 200px;
+    padding: 20px;
+    gap: 15px;
+    display: none;
+    z-index: 15;
+  }
+
+  .links.active {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
